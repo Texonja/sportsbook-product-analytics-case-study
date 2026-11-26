@@ -1,0 +1,8 @@
+# Tested on Python 3.12. Pin direct dependencies for a reproducible portfolio.
+streamlit==1.63.0
+duckdb==1.5.5
+pandas==2.3.3
+numpy==2.2.6
+plotly==6.9.0
+scipy==1.18.1
+pyarrow==23.0.1

@@ -1,0 +1,12 @@
+@echo off
+setlocal
+title Sportsbook Product Analytics Lab
+pushd "%~dp0_internal" || goto failed
+".runtime\python.exe" launcher.py %*
+if errorlevel 1 goto failed
+popd
+exit /b 0
+:failed
+echo Startup failed. See _internal\.run\server.log for details.
+pause
+exit /b 1

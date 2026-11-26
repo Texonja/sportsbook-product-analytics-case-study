@@ -1,0 +1,48 @@
+{
+  "configuration": {
+    "app_versions": [
+      "1.8.0",
+      "2.0.0",
+      "2.1.0",
+      "web-1.8",
+      "web-2.0",
+      "web-2.1"
+    ],
+    "config_sha256": "7558799e122c73b6c6ea7dcd4dd9305a021bb956d46a405e9b1ca6ac19f3ca7f",
+    "data_end": "2025-10-31T00:00:00",
+    "data_start": "2025-06-01T00:00:00",
+    "experiment_end": "2025-10-12T00:00:00",
+    "experiment_start": "2025-09-15T00:00:00",
+    "generator_sha256": "a1c4b5550cc04c316bd0cee692455a1cc3acc315e45b848363fd148b19adb691",
+    "n_players": 20000,
+    "platforms": [
+      "Android",
+      "iOS",
+      "Desktop Web",
+      "Mobile Web"
+    ],
+    "release_date": "2025-08-15T00:00:00",
+    "schema_version": "4.0.0",
+    "seed": 42
+  },
+  "events": 1492739,
+  "files": {
+    "events": {
+      "bytes": 19380678,
+      "rows": 1492739,
+      "sha256": "370a3dfb8fd827007bdfb73b1f9060bcce6eda9a150eaa33bd6c3ae6bfc56f49"
+    },
+    "users": {
+      "bytes": 253053,
+      "rows": 20000,
+      "sha256": "c5ec55f1997a922bf8b70a217b3aeec8ef21b540dd922fe9d1a979368bad6fe7"
+    }
+  },
+  "fingerprint": "35b389d4441d8ffde3efadbdf887ef2ea715a162a182c2df754ac5e1910ab88c",
+  "observation_end": "2025-10-31T00:00:00",
+  "observation_start": "2025-06-01T00:00:00",
+  "players": 20000,
+  "schema_version": "4.0.0",
+  "sessions": 140497,
+  "synthetic": true
+}

@@ -1,0 +1,705 @@
+{
+  "analysis_fingerprint": "05470d3ade5dd91281ce1bca5d659de67780c4d3dd841adf734de234c77a7a87",
+  "counts": {
+    "players": 20000,
+    "raw_events": 1492739,
+    "sessions": 140497
+  },
+  "dataset_fingerprint": "35b389d4441d8ffde3efadbdf887ef2ea715a162a182c2df754ac5e1910ab88c",
+  "default_findings": [
+    {
+      "detail": "78.0% before \u2192 58.5% after the release.",
+      "evidence": "Opened betslips: 13,765 before / 16,102 after. 95% change interval: -20.7 to -18.6 pp.",
+      "title": "Mobile: -19.6 pp conversion change"
+    },
+    {
+      "detail": "79.7% before \u2192 80.8% after the release.",
+      "evidence": "Opened betslips: 4,059 before / 5,370 after. 95% change interval: -0.6 to +2.7 pp.",
+      "title": "Desktop: +1.1 pp conversion change"
+    },
+    {
+      "detail": "Present in 64.3% of abandoned and 30.8% of completed betslips after release.",
+      "evidence": "4,964/7,719 abandoned; 4,236/13,753 completed. Association alone does not establish the cause.",
+      "title": "All platforms \u00b7 Odds changes: +33.5 pp prevalence gap"
+    }
+  ],
+  "followup_end": "2025-09-14",
+  "friction_comparison": [
+    {
+      "behavior": "Odds changed",
+      "change_in_difference_pp": 16.375955817518207,
+      "group": "Mobile",
+      "outcome_adjacent": false,
+      "post_abandoned_rate": 0.6810705741626795,
+      "post_abandoned_total": 6688.0,
+      "post_completed_rate": 0.34629275547057575,
+      "post_completed_total": 9414.0,
+      "post_difference_pp": 33.47778186921037,
+      "pre_abandoned_rate": 0.4563203176704169,
+      "pre_abandoned_total": 3022.0,
+      "pre_completed_rate": 0.2853020571534953,
+      "pre_completed_total": 10743.0,
+      "pre_difference_pp": 17.10182605169216
+    },
+    {
+      "behavior": "Deposit failure",
+      "change_in_difference_pp": -3.5079590142887422,
+      "group": "Mobile",
+      "outcome_adjacent": false,
+      "post_abandoned_rate": 0.08522727272727272,
+      "post_abandoned_total": 6688.0,
+      "post_completed_rate": 0.020076481835564052,
+      "post_completed_total": 9414.0,
+      "post_difference_pp": 6.515079089170866,
+      "pre_abandoned_rate": 0.11912640635340833,
+      "pre_abandoned_total": 3022.0,
+      "pre_completed_rate": 0.01889602531881225,
+      "pre_completed_total": 10743.0,
+      "pre_difference_pp": 10.023038103459609
+    },
+    {
+      "behavior": "Long betslip duration (>120s)",
+      "change_in_difference_pp": 3.156354177020198,
+      "group": "Mobile",
+      "outcome_adjacent": true,
+      "post_abandoned_rate": 0.2751196172248804,
+      "post_abandoned_total": 6688.0,
+      "post_completed_rate": 0.17845761631612492,
+      "post_completed_total": 9414.0,
+      "post_difference_pp": 9.666200090875545,
+      "pre_abandoned_rate": 0.22501654533421575,
+      "pre_abandoned_total": 3022.0,
+      "pre_completed_rate": 0.15991808619566228,
+      "pre_completed_total": 10743.0,
+      "pre_difference_pp": 6.509845913855347
+    },
+    {
+      "behavior": "Repeated selection removal (2+)",
+      "change_in_difference_pp": 2.0590677926410956,
+      "group": "Mobile",
+      "outcome_adjacent": false,
+      "post_abandoned_rate": 0.13546650717703348,
+      "post_abandoned_total": 6688.0,
+      "post_completed_rate": 0.07244529424261738,
+      "post_completed_total": 9414.0,
+      "post_difference_pp": 6.302121293441611,
+      "pre_abandoned_rate": 0.08934480476505625,
+      "pre_abandoned_total": 3022.0,
+      "pre_completed_rate": 0.046914269757051104,
+      "pre_completed_total": 10743.0,
+      "pre_difference_pp": 4.2430535008005155
+    },
+    {
+      "behavior": "Multiple price changes (2+)",
+      "change_in_difference_pp": 8.80392769232455,
+      "group": "Mobile",
+      "outcome_adjacent": false,
+      "post_abandoned_rate": 0.2124700956937799,
+      "post_abandoned_total": 6688.0,
+      "post_completed_rate": 0.09390269810919906,
+      "post_completed_total": 9414.0,
+      "post_difference_pp": 11.856739758458083,
+      "pre_abandoned_rate": 0.07809397749834547,
+      "pre_abandoned_total": 3022.0,
+      "pre_completed_rate": 0.047565856837010145,
+      "pre_completed_total": 10743.0,
+      "pre_difference_pp": 3.0528120661335327
+    },
+    {
+      "behavior": "Odds changed",
+      "change_in_difference_pp": 1.732765088845163,
+      "group": "Desktop",
+      "outcome_adjacent": false,
+      "post_abandoned_rate": 0.39670223084384093,
+      "post_abandoned_total": 1031.0,
+      "post_completed_rate": 0.2249366213413229,
+      "post_completed_total": 4339.0,
+      "post_difference_pp": 17.176560950251805,
+      "pre_abandoned_rate": 0.38349514563106796,
+      "pre_abandoned_total": 824.0,
+      "pre_completed_rate": 0.22905718701700153,
+      "pre_completed_total": 3235.0,
+      "pre_difference_pp": 15.443795861406642
+    },
+    {
+      "behavior": "Deposit failure",
+      "change_in_difference_pp": 0.5573584648196324,
+      "group": "Desktop",
+      "outcome_adjacent": false,
+      "post_abandoned_rate": 0.12318137730358875,
+      "post_abandoned_total": 1031.0,
+      "post_completed_rate": 0.014749942383037565,
+      "post_completed_total": 4339.0,
+      "post_difference_pp": 10.843143492055118,
+      "pre_abandoned_rate": 0.11893203883495146,
+      "pre_abandoned_total": 824.0,
+      "pre_completed_rate": 0.0160741885625966,
+      "pre_completed_total": 3235.0,
+      "pre_difference_pp": 10.285785027235486
+    },
+    {
+      "behavior": "Long betslip duration (>120s)",
+      "change_in_difference_pp": 1.9110282702536185,
+      "group": "Desktop",
+      "outcome_adjacent": true,
+      "post_abandoned_rate": 0.23860329776915615,
+      "post_abandoned_total": 1031.0,
+      "post_completed_rate": 0.13344088499654297,
+      "post_completed_total": 4339.0,
+      "post_difference_pp": 10.516241277261319,
+      "pre_abandoned_rate": 0.22330097087378642,
+      "pre_abandoned_total": 824.0,
+      "pre_completed_rate": 0.13724884080370942,
+      "pre_completed_total": 3235.0,
+      "pre_difference_pp": 8.6052130070077
+    },
+    {
+      "behavior": "Multiple price changes (2+)",
+      "change_in_difference_pp": 0.30760657813729075,
+      "group": "Desktop",
+      "outcome_adjacent": false,
+      "post_abandoned_rate": 0.07759456838021339,
+      "post_abandoned_total": 1031.0,
+      "post_completed_rate": 0.038488130905738646,
+      "post_completed_total": 4339.0,
+      "post_difference_pp": 3.9106437474474744,
+      "pre_abandoned_rate": 0.07281553398058252,
+      "pre_abandoned_total": 824.0,
+      "pre_completed_rate": 0.03678516228748068,
+      "pre_completed_total": 3235.0,
+      "pre_difference_pp": 3.6030371693101837
+    },
+    {
+      "behavior": "Repeated selection removal (2+)",
+      "change_in_difference_pp": 0.9497397717737752,
+      "group": "Desktop",
+      "outcome_adjacent": false,
+      "post_abandoned_rate": 0.08147429679922405,
+      "post_abandoned_total": 1031.0,
+      "post_completed_rate": 0.038488130905738646,
+      "post_completed_total": 4339.0,
+      "post_difference_pp": 4.298616589348541,
+      "pre_abandoned_rate": 0.07645631067961164,
+      "pre_abandoned_total": 824.0,
+      "pre_completed_rate": 0.04296754250386399,
+      "pre_completed_total": 3235.0,
+      "pre_difference_pp": 3.3488768175747654
+    }
+  ],
+  "mobile_friction": [
+    {
+      "abandoned_rate": 0.6810705741626795,
+      "abandoned_total": 6688,
+      "abandoned_with": 4555,
+      "behavior": "Odds changed",
+      "completed_rate": 0.34629275547057575,
+      "completed_total": 9414,
+      "completed_with": 3260,
+      "difference_pp": 33.47778186921037,
+      "ratio": 1.966747970910265
+    },
+    {
+      "abandoned_rate": 0.2124700956937799,
+      "abandoned_total": 6688,
+      "abandoned_with": 1421,
+      "behavior": "Multiple price changes (2+)",
+      "completed_rate": 0.09390269810919906,
+      "completed_total": 9414,
+      "completed_with": 884,
+      "difference_pp": 11.856739758458083,
+      "ratio": 2.262662308666566
+    },
+    {
+      "abandoned_rate": 0.2751196172248804,
+      "abandoned_total": 6688,
+      "abandoned_with": 1840,
+      "behavior": "Long betslip duration (>120s)",
+      "completed_rate": 0.17845761631612492,
+      "completed_total": 9414,
+      "completed_with": 1680,
+      "difference_pp": 9.666200090875545,
+      "ratio": 1.5416524265208476
+    },
+    {
+      "abandoned_rate": 0.08522727272727272,
+      "abandoned_total": 6688,
+      "abandoned_with": 570,
+      "behavior": "Deposit failure",
+      "completed_rate": 0.020076481835564052,
+      "completed_total": 9414,
+      "completed_with": 189,
+      "difference_pp": 6.515079089170866,
+      "ratio": 4.24512987012987
+    },
+    {
+      "abandoned_rate": 0.13546650717703348,
+      "abandoned_total": 6688,
+      "abandoned_with": 906,
+      "behavior": "Repeated selection removal (2+)",
+      "completed_rate": 0.07244529424261738,
+      "completed_total": 9414,
+      "completed_with": 682,
+      "difference_pp": 6.302121293441611,
+      "ratio": 1.8699145140243303
+    }
+  ],
+  "observation_definition": "Complete calendar-day capture declared from 2025-06-01 through 2025-10-31; exact-day returns use this interval.",
+  "post_acquisition": [
+    {
+      "anchor_end": "2025-08-17 00:00:00",
+      "anchor_start": "2025-08-15 00:00:00",
+      "cohort": "2025-08-11 00:00:00",
+      "cohort_size": 376,
+      "d1": 0.2074468085106383,
+      "d1_eligible": 376,
+      "d1_retained": 78,
+      "d30": 0.056910569105691054,
+      "d30_eligible": 123,
+      "d30_retained": 7,
+      "d7": 0.10904255319148937,
+      "d7_eligible": 376,
+      "d7_retained": 41,
+      "release_era": "Post-release"
+    },
+    {
+      "anchor_end": "2025-08-24 00:00:00",
+      "anchor_start": "2025-08-18 00:00:00",
+      "cohort": "2025-08-18 00:00:00",
+      "cohort_size": 942,
+      "d1": 0.16878980891719744,
+      "d1_eligible": 942,
+      "d1_retained": 159,
+      "d30": null,
+      "d30_eligible": 0,
+      "d30_retained": 0,
+      "d7": 0.10084925690021232,
+      "d7_eligible": 942,
+      "d7_retained": 95,
+      "release_era": "Post-release"
+    },
+    {
+      "anchor_end": "2025-08-31 00:00:00",
+      "anchor_start": "2025-08-25 00:00:00",
+      "cohort": "2025-08-25 00:00:00",
+      "cohort_size": 976,
+      "d1": 0.1711065573770492,
+      "d1_eligible": 976,
+      "d1_retained": 167,
+      "d30": null,
+      "d30_eligible": 0,
+      "d30_retained": 0,
+      "d7": 0.10655737704918032,
+      "d7_eligible": 976,
+      "d7_retained": 104,
+      "release_era": "Post-release"
+    },
+    {
+      "anchor_end": "2025-09-07 00:00:00",
+      "anchor_start": "2025-09-01 00:00:00",
+      "cohort": "2025-09-01 00:00:00",
+      "cohort_size": 897,
+      "d1": 0.1716833890746934,
+      "d1_eligible": 897,
+      "d1_retained": 154,
+      "d30": null,
+      "d30_eligible": 0,
+      "d30_retained": 0,
+      "d7": 0.10367892976588629,
+      "d7_eligible": 897,
+      "d7_retained": 93,
+      "release_era": "Post-release"
+    },
+    {
+      "anchor_end": "2025-09-11 00:00:00",
+      "anchor_start": "2025-09-08 00:00:00",
+      "cohort": "2025-09-08 00:00:00",
+      "cohort_size": 523,
+      "d1": 0.15487571701720843,
+      "d1_eligible": 523,
+      "d1_retained": 81,
+      "d30": null,
+      "d30_eligible": 0,
+      "d30_retained": 0,
+      "d7": null,
+      "d7_eligible": 0,
+      "d7_retained": 0,
+      "release_era": "Post-release"
+    }
+  ],
+  "pre_acquisition": [
+    {
+      "anchor_end": "2025-07-20 00:00:00",
+      "anchor_start": "2025-07-18 00:00:00",
+      "cohort": "2025-07-14 00:00:00",
+      "cohort_size": 410,
+      "d1": 0.16341463414634147,
+      "d1_eligible": 410,
+      "d1_retained": 67,
+      "d30": 0.036585365853658534,
+      "d30_eligible": 410,
+      "d30_retained": 15,
+      "d7": 0.10975609756097561,
+      "d7_eligible": 410,
+      "d7_retained": 45,
+      "release_era": "Pre-release"
+    },
+    {
+      "anchor_end": "2025-07-27 00:00:00",
+      "anchor_start": "2025-07-21 00:00:00",
+      "cohort": "2025-07-21 00:00:00",
+      "cohort_size": 892,
+      "d1": 0.18834080717488788,
+      "d1_eligible": 892,
+      "d1_retained": 168,
+      "d30": 0.06278026905829596,
+      "d30_eligible": 892,
+      "d30_retained": 56,
+      "d7": 0.1367713004484305,
+      "d7_eligible": 892,
+      "d7_retained": 122,
+      "release_era": "Pre-release"
+    },
+    {
+      "anchor_end": "2025-08-03 00:00:00",
+      "anchor_start": "2025-07-28 00:00:00",
+      "cohort": "2025-07-28 00:00:00",
+      "cohort_size": 907,
+      "d1": 0.16207276736493936,
+      "d1_eligible": 907,
+      "d1_retained": 147,
+      "d30": 0.08710033076074973,
+      "d30_eligible": 907,
+      "d30_retained": 79,
+      "d7": 0.10915104740904079,
+      "d7_eligible": 907,
+      "d7_retained": 99,
+      "release_era": "Pre-release"
+    },
+    {
+      "anchor_end": "2025-08-10 00:00:00",
+      "anchor_start": "2025-08-04 00:00:00",
+      "cohort": "2025-08-04 00:00:00",
+      "cohort_size": 944,
+      "d1": 0.1673728813559322,
+      "d1_eligible": 944,
+      "d1_retained": 158,
+      "d30": 0.0614406779661017,
+      "d30_eligible": 944,
+      "d30_retained": 58,
+      "d7": 0.125,
+      "d7_eligible": 944,
+      "d7_retained": 118,
+      "release_era": "Pre-release"
+    },
+    {
+      "anchor_end": "2025-08-14 00:00:00",
+      "anchor_start": "2025-08-11 00:00:00",
+      "cohort": "2025-08-11 00:00:00",
+      "cohort_size": 507,
+      "d1": 0.14990138067061143,
+      "d1_eligible": 507,
+      "d1_retained": 76,
+      "d30": 0.0650887573964497,
+      "d30_eligible": 507,
+      "d30_retained": 33,
+      "d7": 0.08481262327416174,
+      "d7_eligible": 507,
+      "d7_retained": 43,
+      "release_era": "Pre-release"
+    }
+  ],
+  "quality": [
+    {
+      "check": "Dataset has observations",
+      "checked": 1,
+      "detail": "An empty source cannot provide evidence of healthy instrumentation or product behavior.",
+      "failures": 0,
+      "status": "PASS"
+    },
+    {
+      "check": "Missing event/user/session IDs",
+      "checked": 1492739,
+      "detail": "All events need stable identifiers.",
+      "failures": 0,
+      "status": "PASS"
+    },
+    {
+      "check": "Duplicate event IDs",
+      "checked": 1492739,
+      "detail": "Duplicate IDs are excluded from metrics but reported here.",
+      "failures": 0,
+      "status": "PASS"
+    },
+    {
+      "check": "Missing user dimension IDs",
+      "checked": 20000,
+      "detail": "The user table must identify every player.",
+      "failures": 0,
+      "status": "PASS"
+    },
+    {
+      "check": "Duplicate user IDs",
+      "checked": 20000,
+      "detail": "User dimension must contain one row per user.",
+      "failures": 0,
+      "status": "PASS"
+    },
+    {
+      "check": "Unknown users",
+      "checked": 1492739,
+      "detail": "Every event user must exist in the user table.",
+      "failures": 0,
+      "status": "PASS"
+    },
+    {
+      "check": "Missing or out-of-range timestamps",
+      "checked": 1492739,
+      "detail": "Naive UTC timestamps must fall inside the declared observation interval.",
+      "failures": 0,
+      "status": "PASS"
+    },
+    {
+      "check": "Unknown app versions",
+      "checked": 1492739,
+      "detail": "Version must be in the tracking schema.",
+      "failures": 0,
+      "status": "PASS"
+    },
+    {
+      "check": "Unknown event names",
+      "checked": 1492739,
+      "detail": "Only defined tracking-plan events are accepted.",
+      "failures": 0,
+      "status": "PASS"
+    },
+    {
+      "check": "Missing session context",
+      "checked": 1492739,
+      "detail": "Identity/session dimensions are required throughout; sports context is required only after sport selection.",
+      "failures": 0,
+      "status": "PASS"
+    },
+    {
+      "check": "Invalid platform or player status",
+      "checked": 1492739,
+      "detail": "Platform and player status use the specified enums.",
+      "failures": 0,
+      "status": "PASS"
+    },
+    {
+      "check": "Missing or invalid bet parameters",
+      "checked": 1492739,
+      "detail": "Successful bets need positive stake; betslip actions need selection/type parameters; terminal outcomes need nonnegative duration.",
+      "failures": 0,
+      "status": "PASS"
+    },
+    {
+      "check": "Missing or invalid odds parameters",
+      "checked": 1492739,
+      "detail": "Price updates need distinct finite decimal prices above 1.",
+      "failures": 0,
+      "status": "PASS"
+    },
+    {
+      "check": "Bet type matches selection count",
+      "checked": 1492739,
+      "detail": "Single bets have one selection; accumulators have more than one.",
+      "failures": 0,
+      "status": "PASS"
+    },
+    {
+      "check": "Selection count reconciliation",
+      "checked": 1492739,
+      "detail": "Each selection_added adds one; each removal subtracts one. Recorded counts must reconcile at every betslip action.",
+      "failures": 0,
+      "status": "PASS"
+    },
+    {
+      "check": "Deposit attempt sequencing",
+      "checked": 1492739,
+      "detail": "Serialized deposit attempts each have one start followed by exactly one success/failure.",
+      "failures": 0,
+      "status": "PASS"
+    },
+    {
+      "check": "Failed deposit recovered before bet",
+      "checked": 1492739,
+      "detail": "This model assumes a failed deposit reflects insufficient funds: conversion requires a later successful recovery.",
+      "failures": 0,
+      "status": "PASS"
+    },
+    {
+      "check": "New-user bet has funding",
+      "checked": 1492739,
+      "detail": "Newly registered users must successfully fund before their first-session bet; returning users may have an existing balance.",
+      "failures": 0,
+      "status": "PASS"
+    },
+    {
+      "check": "Consistent session identity",
+      "checked": 140497,
+      "detail": "User, platform, app version, and assigned exposure must stay fixed inside a session.",
+      "failures": 0,
+      "status": "PASS"
+    },
+    {
+      "check": "Terminal and betslip cardinality",
+      "checked": 140497,
+      "detail": "Exactly one session end; every betslip has exactly one conversion or abandonment.",
+      "failures": 0,
+      "status": "PASS"
+    },
+    {
+      "check": "Session ends last",
+      "checked": 140497,
+      "detail": "No behavior event may occur after session_ended.",
+      "failures": 0,
+      "status": "PASS"
+    },
+    {
+      "check": "Outcome after betslip and before session end",
+      "checked": 140497,
+      "detail": "Terminal betslip outcomes follow the opening and precede exit.",
+      "failures": 0,
+      "status": "PASS"
+    },
+    {
+      "check": "Betslip duration matches timestamps",
+      "checked": 1492739,
+      "detail": "Terminal time_in_betslip must equal elapsed UTC time since the opening, not a separately simulated value.",
+      "failures": 0,
+      "status": "PASS"
+    },
+    {
+      "check": "Odds changes inside open betslip",
+      "checked": 1492739,
+      "detail": "Price changes must happen after betslip opening and before its outcome.",
+      "failures": 0,
+      "status": "PASS"
+    },
+    {
+      "check": "Ordered funnel prerequisites",
+      "checked": 1492739,
+      "detail": "Each downstream funnel event needs prior steps in the same session, with strictly increasing timestamps.",
+      "failures": 0,
+      "status": "PASS"
+    },
+    {
+      "check": "Removal inside open betslip",
+      "checked": 1492739,
+      "detail": "Selection removal occurs within an active betslip.",
+      "failures": 0,
+      "status": "PASS"
+    },
+    {
+      "check": "Experiment exposure eligibility",
+      "checked": 1492739,
+      "detail": "A/B labels are restricted to betslip-exposed sessions in the experiment window.",
+      "failures": 0,
+      "status": "PASS"
+    },
+    {
+      "check": "Missing experiment exposure labels",
+      "checked": 1492739,
+      "detail": "Eligible betslip sessions must receive the frozen A/B exposure label.",
+      "failures": 0,
+      "status": "PASS"
+    },
+    {
+      "check": "Stable randomized assignment",
+      "checked": 20000,
+      "detail": "A user cannot cross between A and B after assignment.",
+      "failures": 0,
+      "status": "PASS"
+    },
+    {
+      "check": "Exposure agrees with user assignment",
+      "checked": 1492739,
+      "detail": "Exposed events must agree with the preassigned user variant.",
+      "failures": 0,
+      "status": "PASS"
+    },
+    {
+      "check": "Acquisition matches first observed activity",
+      "checked": 20000,
+      "detail": "Registrations inside declared complete capture require an observed anchor; pre-existing users may be left-truncated but events cannot predate acquisition.",
+      "failures": 0,
+      "status": "PASS"
+    },
+    {
+      "check": "Acquisition registration order",
+      "checked": 20000,
+      "detail": "A recorded acquisition starts registration and completes it later in the same session.",
+      "failures": 0,
+      "status": "PASS"
+    }
+  ],
+  "release_comparison": [
+    {
+      "ci_high_pp": -13.498615482814555,
+      "ci_low_pp": -15.335791639002798,
+      "common_support_post_share": 1.0,
+      "common_support_pre_share": 1.0,
+      "delta_pp": -14.371494955143449,
+      "group": "All",
+      "post_betslip_sessions": 21472,
+      "post_conversion": 0.6405085692995529,
+      "post_sessions": 28824,
+      "pre_betslip_sessions": 17824,
+      "pre_conversion": 0.7842235188509874,
+      "pre_sessions": 23910,
+      "standardization_coverage": 1.0,
+      "standardized_delta_pp": -14.86978450556402,
+      "standardized_post_conversion": 0.6355256737953472,
+      "standardized_pre_conversion": 0.7842235188509874
+    },
+    {
+      "ci_high_pp": -18.55812551498244,
+      "ci_low_pp": -20.67673501988611,
+      "common_support_post_share": 1.0,
+      "common_support_pre_share": 1.0,
+      "delta_pp": -19.58098126983162,
+      "group": "Mobile",
+      "post_betslip_sessions": 16102,
+      "post_conversion": 0.5846478698298349,
+      "post_sessions": 21530,
+      "pre_betslip_sessions": 13765,
+      "pre_conversion": 0.7804576825281511,
+      "pre_sessions": 18457,
+      "standardization_coverage": 1.0,
+      "standardized_delta_pp": -19.579314383644054,
+      "standardized_post_conversion": 0.5846645386917106,
+      "standardized_pre_conversion": 0.7804576825281512
+    },
+    {
+      "ci_high_pp": 2.706200419506624,
+      "ci_low_pp": -0.6078666819737629,
+      "common_support_post_share": 1.0,
+      "common_support_pre_share": 1.0,
+      "delta_pp": 1.1013115209872248,
+      "group": "Desktop",
+      "post_betslip_sessions": 5370,
+      "post_conversion": 0.8080074487895716,
+      "post_sessions": 7294,
+      "pre_betslip_sessions": 4059,
+      "pre_conversion": 0.7969943335796994,
+      "pre_sessions": 5453,
+      "standardization_coverage": 1.0,
+      "standardized_delta_pp": 1.1013115209872248,
+      "standardized_post_conversion": 0.8080074487895716,
+      "standardized_pre_conversion": 0.7969943335796994
+    }
+  ],
+  "seed": 42,
+  "synthetic": true,
+  "windows": {
+    "post": [
+      "2025-08-15",
+      "2025-09-11"
+    ],
+    "pre": [
+      "2025-07-18",
+      "2025-08-14"
+    ]
+  }
+}
