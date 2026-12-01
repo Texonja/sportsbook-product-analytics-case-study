@@ -1,4 +1,4 @@
-# Sportsbook Product Analytics Lab
+# Sportsbook Product Analytics Case Study
 
 A sportsbook product analytics case study on synthetic data examines the impact of a betslip release on conversion through an ordered session funnel, a friction detector and acquisition cohort retention.
 
@@ -32,7 +32,7 @@ Run `python -m sportsbook_lab.report --check` from the repository root to valida
 
 ## Run locally
 
-**Windows ZIP.** Download the portable ZIP from [Releases](https://github.com/Texonja/sportsbook-product-analytics-lab/releases/tag/v1.1), extract it and double-click `START_APP.bat`. Keep the application window open while using the dashboard.
+**Windows ZIP.** Download the portable ZIP from [Releases](https://github.com/Texonja/sportsbook-product-analytics-case-study/releases/tag/v1.1), extract it and double-click `START_APP.bat`. Keep the application window open while using the dashboard.
 
 **From source.** Use Python 3.12 in a virtual environment. From the repository root, run:
 
