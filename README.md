@@ -44,3 +44,6 @@ streamlit run app.py
 For Streamlit Community Cloud, select this repository, the branch containing the source, `app.py` as the entry point and Python 3.12 in Advanced settings.
 
 Read the [methodology](docs/METHODOLOGY.md) for metric definitions and the [calculated findings](reports/default-findings.md) for counts, uncertainty intervals and follow-up limits.
+
+## License
+MIT, see [LICENSE](LICENSE).
